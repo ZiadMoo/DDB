@@ -1,0 +1,33 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Test results
+TestResults/
+*.trx
+
+# NuGet and package artifacts
+*.nupkg
+*.snupkg
+packages/
+
+# Local configuration and secrets
+*.local.json
+secrets.json
+secrets.*.json
+
+# OS files
+.DS_Store
+Thumbs.db
