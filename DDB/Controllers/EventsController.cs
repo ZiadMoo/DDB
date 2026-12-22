@@ -1,6 +1,7 @@
 using DDB.DTOs;
 using DDB.Entities;
 using DDB.Services.Interfaces;
+using DDB.Utilities;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -23,7 +24,8 @@ public class EventsController(IEventService eventService, ILogger<EventsControll
             Id = Guid.NewGuid(),
             Name = request.Name,
             Location = request.Location,
-            EventDate = request.EventDate
+            // Convert to UTC for CockroachDB compatibility
+            EventDate = request.EventDate.ToUtcForDatabase()
         };
 
         try
